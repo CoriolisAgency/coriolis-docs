@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Coriolis Docs",
-  "description": "Operator guides for Coriolis-managed WooCommerce, FFL Cockpit, POS sync, and GunSearchEngine.",
+  "description": "Operator guides for Coriolis-managed WooCommerce, FFL Cockpit, and POS sync.",
   "colors": {
     "primary": "#1F3A5F",
     "light": "#2E5A8C",
@@ -61,12 +61,6 @@
         "group": "POS",
         "pages": [
           "pos/aim-sync"
-        ]
-      },
-      {
-        "group": "GunSearchEngine",
-        "pages": [
-          "gunsearchengine/install"
         ]
       },
       {

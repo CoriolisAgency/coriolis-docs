@@ -13,7 +13,7 @@ MAP = {
  "index": [
     ("how the Coriolis stack fits", A+"/stack"+U("home")),
     ("FFL Accelerator", "https://fflaccelerator.com/"+U("home")),
-    ("Coriolis AI Studio", A+"/ai-studio"+U("home")),
+    ("Coriolis", A+"/"+U("home")),
     ("Gun Store Game", "https://www.gunstoregame.com/"),
  ],
  "getting-started/what-you-own": [("FFL website plans", A+"/ecommerce"+U("what-you-own")), ("FFL Accelerator pricing", "https://fflaccelerator.com/plan/")],
@@ -39,7 +39,6 @@ MAP = {
  "woocommerce/products": [
     ("firearms dropshipping", A+"/firearms-dropshipping"+U("products")),
     ("selling guns online with WooCommerce", A+"/can-you-use-woocommerce-to-sell-guns"+U("products")),
-    ("list your gun store inventory free", "https://www.gunsearchengine.com/for-dealers/feed"+U("products")),
  ],
  "woocommerce/taxes": [("FFL website pricing", A+"/ecommerce"+U("taxes"))],
  "woocommerce/theme-edits": [("gun store website plans", A+"/ecommerce"+U("theme-edits"))],
@@ -47,16 +46,8 @@ MAP = {
  "ffl-cockpit/catalog-import": [("firearms dropshipping", A+"/firearms-dropshipping"+U("catalog-import")), ("FFL Cockpit and WooCommerce hosting", A+"/ffl-cockpit"+U("catalog-import"))],
  "ffl-cockpit/ffl-checkout": [("FFL Cockpit", A+"/ffl-cockpit"+U("ffl-checkout"))],
  "pos/aim-sync": [("FFL website plans", A+"/ecommerce"+U("aim-sync")), ("AIM POS", A+"/aim-pos"+U("aim-sync")), ("gun store POS", A+"/gun-store-pos"+U("aim-sync"))],
- "gunsearchengine/install": [
-    ("GunSearchEngine.com", "https://www.gunsearchengine.com/"),
-    ("FFL Analytics", "https://www.gunsearchengine.com/for-dealers/ffl-analytics"+U("install")),
-    ("list your store on GunSearchEngine", "https://www.gunsearchengine.com/for-dealers/feed"+U("install")),
-    ("Demand Intelligence", A+"/demand-intelligence"+U("install")),
- ],
  "support/contact": [
     ("FFL Cockpit website and WooCommerce hosting", A+"/ffl-cockpit"+U("contact")),
-    ("Grok Bot setup", A+"/grok-bot-setup"+U("contact")),
-    ("Botopticon", "https://www.botopticon.com/"),
  ],
 }
 BANNED = ["gunsearchagent.com", "2abetsy.com", "fflanalytics.com", "fflaccelerator.com/lp", "nofollow", "gun-store-pos-comparison"]
