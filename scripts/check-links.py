@@ -54,6 +54,8 @@ MAP = {
  ],
  "support/contact": [
     ("FFL Cockpit website and WooCommerce hosting", A+"/ffl-cockpit"+U("contact")),
+    ("Grok Bot setup", A+"/grok-bot-setup"+U("contact")),
+    ("Botopticon", "https://www.botopticon.com/"),
  ],
 }
 BANNED = ["gunsearchagent.com", "2abetsy.com", "fflanalytics.com", "fflaccelerator.com/lp", "nofollow", "gun-store-pos-comparison"]
