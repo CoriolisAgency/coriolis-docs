@@ -13,7 +13,7 @@ MAP = {
  "index": [
     ("how the Coriolis stack fits", A+"/stack"+U("home")),
     ("FFL Accelerator", "https://fflaccelerator.com/"+U("home")),
-    ("Coriolis AI Studio", A+"/ai-studio"+U("home")),
+    ("Coriolis", A+"/"+U("home")),
     ("Gun Store Game", "https://www.gunstoregame.com/"),
  ],
  "getting-started/what-you-own": [("FFL website plans", A+"/ecommerce"+U("what-you-own")), ("FFL Accelerator pricing", "https://fflaccelerator.com/plan/")],
@@ -51,7 +51,6 @@ MAP = {
     ("GunSearchEngine.com", "https://www.gunsearchengine.com/"),
     ("FFL Analytics", "https://www.gunsearchengine.com/for-dealers/ffl-analytics"+U("install")),
     ("list your store on GunSearchEngine", "https://www.gunsearchengine.com/for-dealers/feed"+U("install")),
-    ("Demand Intelligence", A+"/demand-intelligence"+U("install")),
  ],
  "support/contact": [
     ("FFL Cockpit website and WooCommerce hosting", A+"/ffl-cockpit"+U("contact")),
